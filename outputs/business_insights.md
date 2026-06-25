@@ -82,206 +82,164 @@ Classifies transactions into Loss, Low Profit, Medium Profit, and High Profit se
 
 # Business Insights
 
-## Insight 1: Sales Trend Shows Mid-Year Decline Followed by Recovery
+## Insight 1: Sales Show Seasonal Fluctuations with Strong Recovery
 
 ### Observation
-
-Monthly sales fluctuate throughout the year, with a noticeable decline around April followed by a steady recovery toward October and November.
+Sales fluctuate throughout the year, with a noticeable decline around April followed by recovery toward October and November.
 
 ### Data Evidence
-
-Sales peaked above 20M in February, dropped to approximately 15M in April, and recovered to nearly 20M by October.
+Monthly sales peak above 20M in February and October but fall to approximately 15M in April.
 
 ### Business Interpretation
-
-Sales performance appears to be influenced by seasonality or demand fluctuations. The sharp decline in April suggests either reduced customer demand, lower marketing activity, or operational constraints during that period.
+The business experiences seasonal demand patterns, but demand remains resilient and recovers strongly after weaker periods.
 
 ### Recommended Action
-
-Investigate factors contributing to the April decline and identify successful initiatives that supported recovery in the second half of the year. Consider seasonal promotions during weaker months.
+Investigate drivers behind the April decline and replicate successful strategies from high-performing months.
 
 ---
 
-## Insight 2: Profitability Remains Healthy Across the Business
+## Insight 2: The Business Maintains Healthy Profitability
 
 ### Observation
-
-The dashboard reports a profit margin of 15.35%.
+The company generated strong profits relative to sales.
 
 ### Data Evidence
-
 Total Sales = 217,017,652
 Total Profit = 33,306,313
 Profit Margin = 15.35%
 
 ### Business Interpretation
-
-The business retains approximately 15 cents of profit for every dollar of sales generated, indicating overall healthy profitability.
+The company retains approximately 15 cents of profit for every dollar of revenue generated, indicating healthy overall financial performance.
 
 ### Recommended Action
-
-Continue monitoring profit margin alongside discounting and return rates to ensure future sales growth does not come at the expense of profitability.
+Continue monitoring profit margin while controlling discounts and return-related costs.
 
 ---
 
-## Insight 3: Technology Category Is the Largest Profit Contributor
+## Insight 3: Technology Is the Strongest Profit Driver
 
 ### Observation
-
 Technology sub-categories generate significantly higher profits than other categories.
 
 ### Data Evidence
-
-Technology products such as Copiers, Accessories, Phones, and Machines each contribute over 6M in profit, substantially exceeding most Furniture and Office Supplies sub-categories.
+Copiers, Accessories, Phones, and Machines all contribute over 6M in profit.
 
 ### Business Interpretation
-
-Technology products represent the strongest profit engine within the portfolio and likely deliver higher margins or stronger customer demand.
+Technology products provide the strongest combination of demand and profitability.
 
 ### Recommended Action
-
-Increase focus on high-performing technology products through inventory prioritization, targeted promotions, and cross-selling opportunities.
+Increase investment in high-performing technology products through inventory prioritization and targeted promotions.
 
 ---
 
-## Insight 4: Furniture Category Generates Lower Profitability
+## Insight 4: Furniture Delivers Lower Profitability
 
 ### Observation
-
-Furniture sub-categories contribute less profit compared to Technology.
+Furniture products contribute substantially less profit than Technology products.
 
 ### Data Evidence
-
-Furniture products such as Tables, Bookcases, Furnishings, and Chairs generate considerably lower profit than leading Technology sub-categories.
+Furniture sub-categories remain below the average profitability level shown in the dashboard.
 
 ### Business Interpretation
-
-Furniture may face higher costs, greater discounting, higher return rates, or lower margins.
+Furniture may suffer from lower margins, higher return rates, or higher operational costs.
 
 ### Recommended Action
-
-Conduct a profitability review of Furniture products to identify pricing, sourcing, or operational improvements.
+Conduct a profitability review of Furniture products and pricing strategies.
 
 ---
 
-## Insight 5: Furniture Has the Highest Return Risk
+## Insight 5: Higher Discounts Are Associated with Lower Profit
 
 ### Observation
-
-Furniture exhibits the highest return rate among all categories.
+The Discount vs Profit scatter plot shows a clear negative relationship between discount levels and profit.
 
 ### Data Evidence
+The trend line slopes downward as discount percentage increases. Orders with discounts above 20% are more likely to generate low or negative profits.
 
+### Business Interpretation
+Aggressive discounting reduces profitability and may erode margins faster than it increases revenue.
+
+### Recommended Action
+Review discount policies and identify discount thresholds that maintain profitability while supporting sales growth.
+
+---
+
+## Insight 6: Standard Class Shipping Has the Highest Delay Risk
+
+### Observation
+Standard Class contains the largest share of delayed deliveries.
+
+### Data Evidence
+The Shipping Performance chart shows a significantly larger delayed-delivery segment for Standard Class compared with other shipping modes.
+
+### Business Interpretation
+Delivery reliability is weaker for Standard Class shipments, potentially affecting customer satisfaction.
+
+### Recommended Action
+Review logistics processes and carrier performance associated with Standard Class shipping.
+
+---
+
+## Insight 7: Same Day and First Class Shipping Perform Best
+
+### Observation
+Premium shipping methods contain the highest proportion of fast deliveries.
+
+### Data Evidence
+Same Day and First Class shipments are dominated by fast-delivery segments.
+
+### Business Interpretation
+Premium shipping options are meeting customer expectations and supporting positive customer experiences.
+
+### Recommended Action
+Promote premium shipping options where appropriate and maintain service quality standards.
+
+---
+
+## Insight 8: Furniture Has the Highest Return Risk
+
+### Observation
+Furniture exhibits the highest return rate among all product categories.
+
+### Data Evidence
 Furniture Return Rate = 7.67%
 Office Supplies Return Rate = 3.65%
 Technology Return Rate = 3.03%
 
 ### Business Interpretation
-
-Furniture products are returned more than twice as often as Technology products. High return rates can significantly reduce profitability through reverse logistics and customer service costs.
+Furniture products are returned more than twice as often as Technology products, creating additional operational costs.
 
 ### Recommended Action
-
-Investigate return reasons for Furniture products, focusing on product quality, shipping damage, product descriptions, and customer expectations.
+Investigate return reasons, product quality issues, and shipping-related damage within Furniture.
 
 ---
 
-## Insight 6: Standard Class Shipping Shows the Highest Delay Risk
+## Insight 9: Regional Performance Is Uneven
 
 ### Observation
-
-Standard Class shipping contains the largest share of delayed deliveries.
-
-### Data Evidence
-
-The Shipping Performance chart shows a significantly larger delayed shipment segment within Standard Class compared with First Class and Same Day shipping.
-
-### Business Interpretation
-
-Customers using Standard Class shipping are more likely to experience delivery delays, potentially impacting satisfaction and increasing return likelihood.
-
-### Recommended Action
-
-Review logistics performance for Standard Class shipments and evaluate opportunities to improve delivery reliability.
-
----
-
-## Insight 7: Same Day and First Class Shipping Deliver Strong Operational Performance
-
-### Observation
-
-Premium shipping options contain the highest proportion of fast deliveries.
+Sales performance varies significantly across regions.
 
 ### Data Evidence
-
-Same Day and First Class shipping show predominantly fast-delivery segments with minimal delayed shipments.
-
-### Business Interpretation
-
-The company's premium shipping services are performing effectively and meeting customer expectations.
-
-### Recommended Action
-
-Promote premium shipping options to customers who value delivery speed and reliability while maintaining service quality.
-
----
-
-## Insight 8: Geographic Performance Indicates Uneven Sales Distribution
-
-### Observation
-
-Sales performance varies substantially across geographic regions.
-
-### Data Evidence
-
-The Regional Performance map shows darker shading in selected regions, indicating significantly higher sales concentration.
+The Regional Performance map shows darker shading in selected regions, indicating higher sales concentration.
 
 ### Business Interpretation
-
-Revenue generation is concentrated in specific markets, suggesting opportunities for geographic expansion and targeted growth initiatives.
+Certain regions generate substantially more revenue than others.
 
 ### Recommended Action
-
 Analyze characteristics of high-performing regions and replicate successful strategies in lower-performing markets.
 
 ---
 
-## Insight 9: Large Customer Base Creates Opportunity for Revenue Growth
+## Insight 10: Major Growth Opportunity Exists in Technology While Reducing Furniture Risk
 
 ### Observation
-
-The business serves a substantial customer base.
-
-### Data Evidence
-
-Total Customers = 4,096
-
-### Business Interpretation
-
-A large customer base creates opportunities for retention programs, upselling, cross-selling, and loyalty initiatives.
-
-### Recommended Action
-
-Segment customers by purchase behavior and target high-value customers with personalized offers to increase customer lifetime value.
-
----
-
-## Insight 10: Business Opportunity Lies in Expanding High-Profit Categories While Reducing Return Risk
-
-### Observation
-
-Technology delivers the strongest profitability while Furniture generates the highest return rate.
+Technology generates the highest profits while Furniture has the highest return rate.
 
 ### Data Evidence
-
-Technology sub-categories dominate profit contribution, while Furniture records a return rate of 7.67%, more than double Technology's 3.03%.
+Technology sub-categories dominate profitability, whereas Furniture records a return rate of 7.67%.
 
 ### Business Interpretation
-
-The company has an opportunity to increase profitability by emphasizing high-performing Technology products while addressing operational challenges within Furniture.
+Resources can be shifted toward profitable Technology products while operational improvements reduce Furniture-related losses.
 
 ### Recommended Action
-
-Prioritize investment in Technology growth initiatives and launch a root-cause analysis of Furniture returns to improve profitability and customer satisfaction.
-
-
+Expand Technology offerings and launch a return-reduction initiative for Furniture products.

@@ -1,5 +1,3 @@
-# ananyadas_bitsom_ba_2511216_part4_tableau_dashboard
-
 # Retail Business Performance Dashboard
 
 ## Navigation
@@ -19,22 +17,25 @@
 
 # Business Problem Summary
 
-Retail leadership requires a centralized executive dashboard to monitor overall business performance and identify opportunities and risks across sales, profitability, customer activity, shipping performance, and product returns.
+Retail leadership requires a centralized executive dashboard to monitor sales performance, profitability, customer behavior, product performance, shipping efficiency, discount impact, and return patterns.
 
 The objective of this project is to build an interactive Tableau dashboard that enables leadership to:
 
-- Monitor sales and profit performance
-- Evaluate category profitability
-- Analyze regional performance
-- Assess shipping efficiency
-- Track return risk
-- Support data-driven decision making
+- Monitor overall business performance.
+- Identify profitable and underperforming product categories.
+- Analyze regional sales performance.
+- Evaluate shipping effectiveness.
+- Understand the impact of discounting on profitability.
+- Monitor return risk across product categories.
+- Support data-driven strategic decision-making.
+
+The dashboard is designed to provide a single source of truth for executives while highlighting business opportunities and operational risks.
 
 ---
 
 # Dataset Description
 
-The dataset contains retail transaction-level information including:
+The dataset contains retail transaction-level data covering sales, profitability, customer information, shipping performance, discounts, and returns.
 
 ### Date Fields
 
@@ -70,7 +71,7 @@ The dataset contains retail transaction-level information including:
 
 - Return Flag
 
-The dataset was imported into Tableau for analysis and dashboard development.
+The dataset was loaded into Tableau and inspected to verify data types, geographic roles, and measure dimensions before analysis.
 
 ---
 
@@ -78,24 +79,25 @@ The dataset was imported into Tableau for analysis and dashboard development.
 
 The Tableau workbook contains:
 
-### Calculated Fields
+## Calculated Fields
 
-Custom business metrics used for analysis.
+Custom business metrics used throughout the dashboard.
 
-### Individual Worksheets
+## Worksheets
 
 - Sales Trend
 - Shipping Performance
 - Regional Performance Analysis
-- Category Profitability
 - Return Analysis
+- Discount vs Profit
+- Category Profitability
 - KPI Cards
 
-### Executive Dashboard
+## Executive Dashboard
 
-Retail Business Performance Dashboard
+**Retail Business Performance Dashboard**
 
-The dashboard combines financial, operational, and customer-focused metrics into a single executive reporting view.
+The dashboard combines financial, operational, and customer-focused metrics into a single executive reporting interface.
 
 ---
 
@@ -103,63 +105,79 @@ The dashboard combines financial, operational, and customer-focused metrics into
 
 ## Profit Margin
 
-**Formula**
+### Formula
 
 ```tableau
 SUM([Profit]) / SUM([Sales])
 ```
 
-**Purpose**
+### Purpose
 
-Measures profitability efficiency.
+Measures profitability efficiency by showing the percentage of revenue retained as profit.
+
+### Business Value
+
+Helps leadership identify profitable business segments and monitor overall financial health.
 
 ---
 
 ## Cost
 
-**Formula**
+### Formula
 
 ```tableau
 [Sales] - [Profit]
 ```
 
-**Purpose**
+### Purpose
 
-Estimates cost associated with generating sales.
+Estimates the cost associated with generating revenue.
+
+### Business Value
+
+Supports profitability and cost analysis.
 
 ---
 
-## Average Order Value
+## Average Order Value (AOV)
 
-**Formula**
+### Formula
 
 ```tableau
 SUM([Sales]) / COUNTD([Order ID])
 ```
 
-**Purpose**
+### Purpose
 
 Measures average revenue generated per order.
+
+### Business Value
+
+Provides insight into customer purchasing behavior and transaction value.
 
 ---
 
 ## Return Rate
 
-**Formula**
+### Formula
 
 ```tableau
 SUM([Return Flag]) / COUNT([Order ID])
 ```
 
-**Purpose**
+### Purpose
 
-Measures percentage of orders that are returned.
+Measures the percentage of orders that are returned.
+
+### Business Value
+
+Helps identify categories and segments with elevated return risk.
 
 ---
 
 ## Shipping Delay Bucket
 
-**Formula**
+### Formula
 
 ```tableau
 IF [Delivery Days] <= 2 THEN "Fast (0-2 Days)"
@@ -169,9 +187,13 @@ ELSE "Severely Delayed (9+ Days)"
 END
 ```
 
-**Purpose**
+### Purpose
 
-Categorizes delivery performance into business-friendly groups.
+Categorizes delivery performance into meaningful business groups.
+
+### Business Value
+
+Allows leadership to evaluate logistics performance and identify shipping risks.
 
 ---
 
@@ -179,52 +201,90 @@ Categorizes delivery performance into business-friendly groups.
 
 ## KPI Cards
 
-The dashboard includes:
+The dashboard includes four executive KPI cards:
 
 - Total Profit
 - Total Sales
 - Number of Customers
 - Profit Margin
 
+These KPIs provide an immediate summary of overall business performance.
+
 ---
 
 ## Sales Trend
 
-**Chart Type:** Line Chart
+### Chart Type
 
-Shows sales performance over time.
+Line Chart
+
+### Purpose
+
+Shows how sales change over time and highlights seasonality and growth patterns.
 
 ---
 
 ## Shipping Performance
 
-**Chart Type:** 100% Stacked Horizontal Bar Chart
+### Chart Type
 
-Shows delivery performance across shipping modes.
+100% Stacked Horizontal Bar Chart
+
+### Purpose
+
+Compares shipping modes and their delivery performance by delay category.
 
 ---
 
 ## Regional Performance Analysis
 
-**Chart Type:** Filled Geographic Map
+### Chart Type
 
-Shows geographic sales performance.
+Filled Geographic Map
 
----
+### Purpose
 
-## Category Profitability
-
-**Chart Type:** Horizontal Bar Chart
-
-Compares profitability across categories and sub-categories.
+Visualizes sales distribution across geographic regions.
 
 ---
 
 ## Return Analysis
 
-**Chart Type:** Horizontal Bar Chart
+### Chart Type
 
-Compares return rates across product categories.
+Horizontal Bar Chart
+
+### Purpose
+
+Compares return rates across product categories and identifies return risk.
+
+---
+
+## Discount vs Profit
+
+### Chart Type
+
+Scatter Plot with Trend Line
+
+### Purpose
+
+Shows the relationship between discount percentage and profitability.
+
+Helps leadership understand whether increased discounting is contributing to profit erosion.
+
+---
+
+## Category Profitability
+
+### Chart Type
+
+Horizontal Bar Chart
+
+### Purpose
+
+Compares profitability across categories and sub-categories.
+
+Identifies the strongest and weakest profit contributors.
 
 ---
 
@@ -234,25 +294,34 @@ Compares return rates across product categories.
 
 The dashboard includes:
 
-- Region
-- Ship Mode
-- Category
-- Month of Order Date
+### Region Filter
 
-These filters are applied across dashboard views to support exploratory analysis.
+Allows analysis by geographic area.
+
+### Ship Mode Filter
+
+Supports operational performance analysis.
+
+### Category Filter
+
+Allows users to focus on specific product groups.
+
+### Month Filter
+
+Enables monthly and seasonal trend exploration.
 
 ---
 
 ## Dashboard Interactions
 
-Users can:
+Users can dynamically filter the dashboard to:
 
-- Filter results by region
-- Analyze performance by category
-- Evaluate shipping mode effectiveness
-- Examine monthly trends
+- Compare regions.
+- Evaluate specific product categories.
+- Analyze shipping modes.
+- Review monthly performance trends.
 
-Interactive filtering enables dynamic business exploration without creating multiple dashboards.
+The filters update all visualizations simultaneously, providing a consistent analytical experience.
 
 ---
 
@@ -260,7 +329,7 @@ Interactive filtering enables dynamic business exploration without creating mult
 
 ## Sales Performance
 
-Sales show seasonal fluctuations, with a noticeable decline around April followed by recovery in later months.
+Sales fluctuate throughout the year, with a noticeable decline around April followed by strong recovery in later months, indicating seasonality and resilient demand.
 
 ---
 
@@ -272,51 +341,59 @@ The business generated:
 - Total Profit: 33,306,313
 - Profit Margin: 15.35%
 
-indicating healthy overall profitability.
+These metrics indicate strong overall financial performance.
 
 ---
 
-## Category Performance
+## Technology Drives Profit Growth
 
-Technology sub-categories generate the strongest profits and represent the company's most valuable product group.
+Technology sub-categories such as Copiers, Accessories, Phones, and Machines generate the highest profits and represent the strongest business segment.
 
 ---
 
-## Return Risk
+## Furniture Underperforms
 
-Furniture has the highest return rate at 7.67%, significantly exceeding Office Supplies and Technology.
+Furniture contributes less profit than Technology and simultaneously experiences the highest return rate, indicating operational and profitability challenges.
+
+---
+
+## Discount Impact
+
+The Discount vs Profit analysis shows a clear negative relationship between discount levels and profitability.
+
+As discounts increase, profit generally decreases, suggesting that aggressive discounting may erode margins.
 
 ---
 
 ## Shipping Performance
 
-Standard Class shipping exhibits the largest proportion of delayed deliveries, while Same Day and First Class shipping perform most effectively.
+Standard Class shipping exhibits the largest share of delayed deliveries, while Same Day and First Class shipping consistently achieve faster delivery performance.
+
+---
+
+## Return Risk
+
+Furniture has the highest return rate at 7.67%, significantly exceeding Office Supplies (3.65%) and Technology (3.03%).
 
 ---
 
 ## Geographic Opportunity
 
-Regional performance varies significantly, suggesting opportunities for expansion in lower-performing markets.
+Regional performance varies significantly across markets, suggesting opportunities to expand successful strategies into lower-performing regions.
 
 ---
 
 # Dashboard Story Summary
 
-The dashboard indicates a financially healthy business with strong sales and profitability supported by high-performing Technology products.
+The dashboard reveals a financially healthy retail business generating over 217 million in sales and maintaining a profit margin of 15.35%.
 
-However, operational risks are visible in:
+Technology products are the primary profit drivers and represent the strongest growth opportunity. However, Furniture exhibits the highest return rate and lower profitability, indicating a need for operational improvements.
 
-- Furniture return rates
-- Standard Class shipping delays
+The Shipping Performance analysis highlights delivery challenges within Standard Class shipments, while premium shipping options demonstrate strong reliability.
 
-The analysis suggests leadership should:
+The Discount vs Profit analysis reveals that higher discount levels are associated with lower profitability, highlighting the importance of disciplined discount management.
 
-- Expand high-profit Technology categories
-- Reduce Furniture return rates
-- Improve shipping reliability
-- Replicate success in strong-performing regions
-
-These actions can improve profitability, customer satisfaction, and long-term growth.
+Overall, leadership should focus on expanding high-performing Technology products, reducing Furniture returns, improving delivery performance, and optimizing discount strategies to maximize long-term profitability and growth.
 
 ---
 
@@ -324,24 +401,28 @@ These actions can improve profitability, customer satisfaction, and long-term gr
 
 ## Assumptions
 
-- Return Flag correctly identifies returned orders.
-- Delivery Days accurately represent shipping performance.
+- Return Flag accurately identifies returned orders.
+- Delivery Days correctly represent shipping performance.
 - Sales and Profit values are complete and accurate.
-- Customer records are unique and properly maintained.
+- Customer records are unique and correctly maintained.
+- Geographic information is correctly assigned to regions.
+
+---
 
 ## Limitations
 
-- Dashboard focuses on aggregated business performance.
+- The dashboard focuses on aggregated business performance.
 - Customer-level behavior analysis is not included.
 - Return reasons are unavailable.
 - Marketing campaign effectiveness is not analyzed.
-- Profitability drivers beyond category level are not investigated.
+- The Discount vs Profit visualization shows correlation, not causation.
+- Regional performance differences are identified but not explained.
 
 ---
 
 # Screenshots Included
 
-The following screenshots are included in the repository:
+The following screenshot is included in the repository:
 
 ## Executive Dashboard
 
@@ -349,9 +430,7 @@ The following screenshots are included in the repository:
 screenshots/full_dashboard.png
 ```
 
-Displays the complete Retail Business Performance Dashboard.
-
-Additional screenshots may be included for individual worksheet views if required.
+This screenshot displays the complete Retail Business Performance Dashboard including KPI cards, trend analysis, shipping performance, regional analysis, discount impact, category profitability, return analysis, and interactive filters.
 
 ---
 
@@ -359,7 +438,7 @@ Additional screenshots may be included for individual worksheet views if require
 
 ## Tableau Files
 
-- Tableau Workbook (.twb/.twbx)
+- Retail_Business_Performance_Dashboard.twbx
 
 ## Documentation
 
@@ -371,10 +450,5 @@ Additional screenshots may be included for individual worksheet views if require
 ## Screenshots
 
 - screenshots/full_dashboard.png
-- full_dashboard.png	
-- sales_trend_view.png
-- regional_performance_view.png	
-- category_profitability_view.png
-- filter_interaction_view.png
 
-This project demonstrates the use of Tableau for executive-level business intelligence, combining financial, operational, and customer-focused analytics into a single interactive dashboard.
+This project demonstrates the use of Tableau for executive-level business intelligence by combining sales analytics, profitability analysis, operational monitoring, discount evaluation, and return-risk assessment into a single interactive dashboard.

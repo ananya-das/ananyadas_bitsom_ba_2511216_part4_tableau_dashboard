@@ -151,6 +151,40 @@ Leadership can identify:
 
 ---
 
+# Discount vs Profit
+
+## Business Question
+
+How does discounting affect profitability?
+
+## Chart Type
+
+Scatter Plot with Trend Line
+
+## Why This Chart Is Appropriate
+
+Both Discount and Profit are continuous numerical variables. A scatter plot is the most effective visualization for identifying relationships, patterns, outliers, and correlations between two numeric measures.
+
+## Fields Used
+
+- Columns: Discount
+- Rows: Profit
+- Color: Category
+- Detail: Order-Level Records
+- Trend Line: Linear Trend
+- Filters: Region, Category, Ship Mode, Month
+
+## Design Principles Applied
+
+- Relationship-focused visualization
+- Trend line to reveal overall pattern
+- Individual marks preserve data granularity
+- Clear identification of outliers
+
+## Mistake Avoided
+
+Avoided using bar charts because averages would hide the variation in profitability across individual discount levels. The scatter plot reveals the actual distribution and relationship between discounting and profit.
+
 ## Category Profitability
 
 ### Chart Type
